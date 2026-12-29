@@ -15,11 +15,22 @@ Using Helmholtz–Lorentz orthogonal decompositions across admissible three-dime
 - `paper/stokesian_active_laws_v1.pdf`: the paper (v1, 47 pages).
 - `paper/stokesian_active_laws_v1.tex`: its LaTeX source.
 - `paper/fig1_active_suspensions.pdf, paper/fig2_spheroids_and_deforming.pdf, paper/fig3_capillary_and_ciliary_pump.pdf, paper/fig4_nonlinear_phoretic_pe.pdf`: the figures.
+- `lean/`: partial Lean 4.37.1 formalization (see [`lean/README.md`](lean/README.md)).
 - `SHA256SUMS`: checksums of the files.
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_stokesian_active_laws/tree/main/lean
+
+**Partial formalization.** Lean 4 and nanoda checked the proofs. `lake comparator` matched all 56 proved declarations to their Lean statements. Eighteen are direct. Thirty-eight are conditional, including steps of this paper's own proof taken as hypotheses. Theorems 1–5 each have selected deductions in Lean. None is formalized in full. No custom Lean axioms are used. See [the proof guide](lean/README.md) for the assumptions and omissions.
+
+Theorem numbers as in version 1 of the paper.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_stokesian_active_laws/
 
 ## License
 
-- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The paper (`paper/`) and Lean 4 formalization (`lean/`): Copyright (C) Dave Goel 2026–now. All rights reserved. See [`LICENSE`](LICENSE).
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
@@ -27,6 +38,7 @@ Using Helmholtz–Lorentz orthogonal decompositions across admissible three-dime
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
 - **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-27 21:16:13 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981890** (`2026-12-27 21:45:01 UTC`)
+- **`lean_v1`** — [`timestamps/lean_v1/TIMESTAMP_PROOF.md`](timestamps/lean_v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/lean_v1/SHA256SUMS.txt`](timestamps/lean_v1/SHA256SUMS.txt) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
